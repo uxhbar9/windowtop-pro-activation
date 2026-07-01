@@ -1,0 +1,1 @@
+# windowtop-pro-activation
